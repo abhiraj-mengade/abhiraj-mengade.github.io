@@ -2,12 +2,15 @@
 title: Abhiraj Mengade # name of the site
 author: Abhiraj Mengade # name of site's author
 email: abhiraj.mengade@outlook.com # email of site's author
-url: https://abhiraj-mengade.github.io # root address of the site
+url: https://abhirajmengade.com # root address of the site
 baseurl: "" # subpath of the site, e.g. "/blog" (leave it blank "" if you're site shouldn't use a subpath)
 description: > # description of the site (multiple lines allowed)
-  Abhiraj Mengade - Founder of Skyllai, Co-founder of MontaQ Labs, and former MTS at Oracle.
+  Abhiraj Mengade - Co-founder & CEO of Falkram. Previously co-founder of MontaQ Labs and engineer at Oracle Cloud.
 
 #google_analytics: UA-NNNNNNNN-N
+
+include:
+ - _pages
 
 header_pages:
  - index.md

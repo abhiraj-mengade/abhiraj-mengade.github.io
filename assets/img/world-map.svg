@@ -20,14 +20,14 @@
 <style>
   path, g { fill: #d9dedb; stroke: #ffffff; stroke-width: 0.65px; transition: fill 0.2s; }
   /* Visited Countries */
-  #vn, #th, #my, #sg, #jp, #cn, #id, #tw, #in, #ph,
-  #vn path, #th path, #my path, #sg path, #jp path, #cn path, #id path, #tw path, #in path, #ph path {
+  #vn, #th, #my, #sg, #jp, #cn, #id, #tw, #in, #ph, #la, #kh,
+  #vn path, #th path, #my path, #sg path, #jp path, #cn path, #id path, #tw path, #in path, #ph path, #la path, #kh path {
     fill: #2f7d55 !important;
     cursor: pointer;
   }
   /* Hover Effect */
-  #vn:hover, #th:hover, #my:hover, #sg:hover, #jp:hover, #cn:hover, #id:hover, #tw:hover, #in:hover, #ph:hover,
-  #vn path:hover, #th path:hover, #my path:hover, #sg path:hover, #jp path:hover, #cn path:hover, #id path:hover, #tw path:hover, #in path:hover, #ph path:hover {
+  #vn:hover, #th:hover, #my:hover, #sg:hover, #jp:hover, #cn:hover, #id:hover, #tw:hover, #in:hover, #ph:hover, #la:hover, #kh:hover,
+  #vn path:hover, #th path:hover, #my path:hover, #sg path:hover, #jp path:hover, #cn path:hover, #id path:hover, #tw path:hover, #in path:hover, #ph path:hover, #la path:hover, #kh path:hover {
     fill: #49a675 !important;
   }
 </style>

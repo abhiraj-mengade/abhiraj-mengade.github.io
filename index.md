@@ -1,5 +1,6 @@
 ---
-title: /home
+title: Abhiraj Mengade
+nav: /home
 layout: home
 permalink: /
 ---
@@ -8,6 +9,9 @@ permalink: /
 # Hi, I'm Abhiraj Mengade.
 
 i'm currently:
-@Building [Falkram](https://falkram.com)
-@Co-founder at [MontaQ Labs](https://www.montaq.org/)
+@Building [Falkram](https://www.falkram.com)
 +++ a [few other things](about)...
+
+previously:
+@Co-founder of MontaQ Labs
+@Engineer at Oracle Cloud

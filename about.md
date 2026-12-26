@@ -1,6 +1,7 @@
 ---
 layout: page
-title: /about
+title: About
+nav: /about
 permalink: /about
 ---
 
@@ -8,17 +9,17 @@ permalink: /about
 
 # Abhiraj Mengade
 
-Software Engineer & Entrepreneur building [Skyllai](https://skyllai.com). 
-Co-founder at [MontaQ Labs](https://www.montaq.org/). Previously @ [Oracle OCI](https://www.oracle.com/cloud/).
+Software Engineer & Entrepreneur. Co-founder & CEO of [Falkram](https://www.falkram.com).
+Previously co-founder of MontaQ Labs and engineer at [Oracle OCI](https://www.oracle.com/cloud/).
 
-I hold a B.Tech in Computer Science from [NIT Karnataka](https://www.nitk.ac.in/) (2024) and a B.Sc in Data Science from [IIT Madras](https://www.iitm.ac.in/). I also graduated from the [Polkadot Blockchain Academy](https://polkadot.academy/) (PBA) 2024 Singapore Cohort with Distinction (96.5/100).
+I hold a B.Tech in Computer Science from [NIT Karnataka](https://www.nitk.ac.in/) (2024). I also graduated from the [Polkadot Blockchain Academy](https://polkadot.academy/) (PBA) 2024 Singapore Cohort with Distinction (96.5/100).
 
 ---
 
 ### Work
 
-**[Skyllai](https://skyllai.com)** | Founder | 2026 – Present
-*Building the future of education.*
+**[Falkram](https://www.falkram.com)** | Co-founder & CEO | 2026 – Present
+*Engineering studio. We build systems for work you can't undo: permits, approvals and records. Also the team behind [Skyllai](https://www.skyllai.com), which helps teachers mark handwritten exams.*
 
 **[Oracle Cloud Infrastructure](https://www.oracle.com/cloud/)** | MTS | 2024 – 2026
 *Multi-ASN architecture, Zero-Trust security (Calico/OPA), and service deployment workflows.*
@@ -39,7 +40,10 @@ I hold a B.Tech in Computer Science from [NIT Karnataka](https://www.nitk.ac.in/
 
 ### Projects & Hackathons
 
-**[Khoj](https://khoj.club)** | AI, AR, Polkadot
+**JamAI** | Robotics, AI | 2026
+*Mini robot that teaches through Socratic questions. **2nd runner-up** at the **MIT Media Lab AI & Robotics Hackathon**, Bangkok.*
+
+**Khoj** | AI, AR, Polkadot
 *Geo-location AI treasure hunt. **Top 10 Finalist** at **ETHIndia '24**; Polkadot Track Winner. Backed by Polkadot Fast Grants.*
 
 **[Summa](https://github.com/MontaQLabs/summa)** | Rust, Polkadot PVM, HE
@@ -63,7 +67,7 @@ I hold a B.Tech in Computer Science from [NIT Karnataka](https://www.nitk.ac.in/
 **[Chargeswap](https://devfolio.co/projects/chargeswap-3527)** | $5k Filecoin Grant
 *EV battery swapping platform. **ETH-India '22** winner; recipient of a $5k Filecoin grant.*
 
-**[MontaQ Labs](https://montaq.org)** | Web3 Foundation Backed
+**MontaQ Labs** | Web3 Foundation Backed
 *Web3 protocols & infra startup. Backed by the Web3 Foundation.*
 
 ---
@@ -86,7 +90,7 @@ I hold a B.Tech in Computer Science from [NIT Karnataka](https://www.nitk.ac.in/
 **Curator** | [Polkadot OS Bounty](https://github.com/PolkadotOpenSourceGrants/apply)
 *Reviewing and curating open-source project proposals.*
 
-**Education** | [ArQ](https://montaq.org/arq) & PBA-X TA
+**Education** | [ArQ](https://thearqhive.org) & PBA-X TA
 *Mentored 200+ students as a TA for PBA-X. Organized 15+ Web3 events via ArQ across India & China.*
 
 ---
@@ -99,11 +103,11 @@ I hold a B.Tech in Computer Science from [NIT Karnataka](https://www.nitk.ac.in/
 
 ### Travel
 
-Vietnam, Thailand, Malaysia, Singapore, Japan, China, Indonesia, Taiwan, India, Philippines, Hong Kong.
+Vietnam, Thailand, Malaysia, Singapore, Japan, China, Indonesia, Taiwan, India, Philippines, Hong Kong, Laos, Cambodia.
 
 <figure class="travel-map">
   <img src="/assets/img/world-map.svg" alt="World map highlighting countries Abhiraj has visited">
   <figcaption>Countries visited</figcaption>
 </figure>
 
-[View Resume](https://drive.google.com/file/d/15KrxFbAdso1hMbY9Wd6vFQbwhM6DHWoq/view?usp=drive_link)
+[View Resume](/assets/abhiraj-mengade-cv.pdf)
